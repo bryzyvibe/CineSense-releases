@@ -1,17 +1,19 @@
 {
  "format": 1,
- "version": "2.182.0",
- "commit": "db672111de0925c1da346cb1addfb76bb7567452",
- "tree": "9ecebdfb7de82eaee758081f67e7a4109983bcce",
+ "version": "2.185.0",
+ "commit": "acb69ddd3e94a4876ca712b76bc63c80fd528cf8",
+ "tree": "3349bf7a82999e0b697430b1b6e0b3aced1c5993",
  "board": {
-  "results": 82,
+  "results": 83,
   "failed": 0,
-  "checks": 27978,
+  "checks": 29527,
   "skipped": 0,
   "red": false,
-  "code": "exact",
-  "differs": [],
-  "date": "2026-12-10",
+  "code": "tests-only",
+  "differs": [
+   "test-unfinished.sh"
+  ],
+  "date": "2026-12-15",
   "released_red_because": ""
  },
  "mac": {
@@ -33,7 +35,7 @@
  ],
  "intro": [
   "**Tested** means we ran it, and this page says on what, when, and with which version. **Expected to work** means we think it will and have no record of running it. Nothing on this page is a promise.",
-  "The automatic tests ran on 10 December 2026, on the exact code in this download."
+  "The automatic tests ran on 15 December 2026, on the exact code in this download except one test file that is not part of the app."
  ],
  "sections": [
   {
@@ -52,7 +54,7 @@
    "say": [
     "Copying to and from **FAT32, exFAT, Mac OS Extended and APFS** was tested.",
     "Those tests ran on **disk images**. macOS mounts a disk image with the same file system drivers as a real card, but a disk image is not a physical card or a card reader.",
-    "Used for real, outside the tests, CineSense read cards formatted as FAT (FAT32 or FAT16) and exFAT and wrote to drives formatted as exFAT and APFS; the last time on 9 December 2026 with CineSense 2.182.0.",
+    "Used for real, outside the tests, CineSense read cards formatted as FAT (FAT32 or FAT16) and exFAT and wrote to drives formatted as exFAT and APFS; the last time on 15 December 2026 with CineSense 2.185.0.",
     "Not tested: NTFS drives, network drives, drives behind hubs or docks, and cards in readers other than the ones we own."
    ]
   },
@@ -62,7 +64,7 @@
    "say": [
     "**Tested** below means a real card. Each camera is in one group only, the highest its records support.",
     "**Tested on real cards.** Cards from these cameras were copied and checked by CineSense on a real Mac, outside the tests. The date is the last time. This says the card was read, filed by date and verified; it does not say every setting works with that camera.",
-    "- **Sony ZV-E1**: Copied and checked 48 times, the last on 9 December 2026 with CineSense 2.182.0.",
+    "- **Sony ZV-E1**: Copied and checked 79 times, the last on 15 December 2026 with CineSense 2.185.0.",
     "- **Sony FX3**: Copied and checked 4 times, the last on 20 November 2026 with CineSense 2.182.0.",
     "- **Sony FX5**: Copied and checked twice, the last on 23 November 2026 with CineSense 2.182.0.",
     "- **Nikon ZR**: Copied and checked 7 times, the last on 8 December 2026 with CineSense 2.182.0.",
@@ -101,7 +103,7 @@
    "say": [
     "Sending a day to Resolve was run for real in **DaVinci Resolve Studio 21.2.0.5**: 7 sends, the last on 9 December 2026 with CineSense 2.182.0.",
     "Also run for real in DaVinci Resolve Studio 21.1.0.14: 7 sends, the last on 15 November 2026 with CineSense 2.178.1.",
-    "The automatic tests send into **a model of Resolve built from measurements**, not into Resolve itself. 1436 of those checks ran, and none was skipped.",
+    "The automatic tests send into **a model of Resolve built from measurements**, not into Resolve itself. 1465 of those checks ran, and none was skipped.",
     "Other versions of Resolve: not tested.",
     "The free version of Resolve cannot be controlled by other apps: not tested. Sending to Premiere Pro or Final Cut Pro: **not supported**."
    ]
@@ -119,11 +121,11 @@
    "id": "board",
    "title": "How the automatic tests went",
    "say": [
-    "**82 results on the board, none failed.**",
-    "They are the engine's test suites, the app's own self-test (14522 checks), the Resolve colour check, the CineSearch suite and the tidy check.",
-    "In all, 27978 checks passed.",
+    "**83 results on the board, none failed.**",
+    "They are the engine's test suites, the app's own self-test (15265 checks), the Resolve colour check, the CineSearch suite and the tidy check.",
+    "In all, 29527 checks passed.",
     "No check was skipped.",
-    "Run on 10 December 2026, on the Mac above."
+    "Run on 15 December 2026, on the Mac above."
    ]
   },
   {
@@ -145,11 +147,11 @@
    "id": "sony-zv-e1",
    "display": "Sony ZV-E1",
    "level": "real",
-   "say": "Copied and checked 48 times, the last on 9 December 2026 with CineSense 2.182.0.",
-   "runs": 48,
+   "say": "Copied and checked 79 times, the last on 15 December 2026 with CineSense 2.185.0.",
+   "runs": 79,
    "last": {
-    "date": "2026-12-09",
-    "version": "2.182.0"
+    "date": "2026-12-15",
+    "version": "2.185.0"
    },
    "from": "here"
   },
@@ -354,8 +356,8 @@
    "apfs"
   ],
   "last": {
-   "date": "2026-12-09",
-   "version": "2.182.0"
+   "date": "2026-12-15",
+   "version": "2.185.0"
   }
  },
  "resolve_live": [
@@ -394,5 +396,5 @@
    "last": "2026-10-17"
   }
  },
- "notes_block": "**Tested on**\n\nTested means we ran it. Expected to work means we have no record of running it. The full list is in CineSense-2.182.0-tested-on.md next to this download.\n\n- One Mac: MacBook Pro, Apple M1 Max, macOS 26.7.2. Not tested on macOS 13, 14 or 15, on Intel Macs, or on other chips.\n- FAT32, exFAT, Mac OS Extended and APFS on disk images. Not on physical cards in every reader.\n- Cameras: real cards copied and checked for six cameras (Sony, Nikon, DJI and Insta360); a real card's layout read for one camera; test cards only for three cameras; expected to work, no record yet, for 17 cameras.\n- DaVinci Resolve Studio 21.2.0.5, run for real; the automatic tests use a model of Resolve. Not tested: other versions, the free version, Premiere Pro, Final Cut Pro.\n- Cloud copies to Backblaze B2, Google Drive, Dropbox and Hetzner Storage Box (SFTP), run for real. Not run against a real account: an SFTP server of your own; Amazon S3 and other S3 services.\n- 82 board results on this exact code, none failed.\n"
+ "notes_block": "**Tested on**\n\nTested means we ran it. Expected to work means we have no record of running it. The full list is in CineSense-2.185.0-tested-on.md next to this download.\n\n- One Mac: MacBook Pro, Apple M1 Max, macOS 26.7.2. Not tested on macOS 13, 14 or 15, on Intel Macs, or on other chips.\n- FAT32, exFAT, Mac OS Extended and APFS on disk images. Not on physical cards in every reader.\n- Cameras: real cards copied and checked for six cameras (Sony, Nikon, DJI and Insta360); a real card's layout read for one camera; test cards only for three cameras; expected to work, no record yet, for 17 cameras.\n- DaVinci Resolve Studio 21.2.0.5, run for real; the automatic tests use a model of Resolve. Not tested: other versions, the free version, Premiere Pro, Final Cut Pro.\n- Cloud copies to Backblaze B2, Google Drive, Dropbox and Hetzner Storage Box (SFTP), run for real. Not run against a real account: an SFTP server of your own; Amazon S3 and other S3 services.\n- 83 board results on this exact code (one test file differs), none failed.\n"
 }
